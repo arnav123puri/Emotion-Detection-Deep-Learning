@@ -1,0 +1,15 @@
+Best Val Accuracy: 61.79%
+
+              precision    recall  f1-score   support
+
+       angry     0.5273    0.6660    0.5886       958
+     disgust     0.5748    0.6577    0.6134       111
+        fear     0.5155    0.4395    0.4744      1024
+       happy     0.9073    0.7999    0.8502      1774
+         sad     0.5778    0.6805    0.6250      1233
+    surprise     0.5680    0.4218    0.4841      1247
+     neutral     0.7018    0.8664    0.7754       831
+
+    accuracy                         0.6499      7178
+   macro avg     0.6246    0.6474    0.6302      7178
+weighted avg     0.6562    0.6499    0.6471      7178
